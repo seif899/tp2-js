@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Gestionnaire de Tâches</h1>
+
+    <div class="input-container">
+        <input type="text" id="taskInput" placeholder="Ajouter une tâche...">
+        <button id="addBtn">Ajouter</button>
+    </div>
+
+    <div class="stats">
+        <span id="countTotal">Total : 0</span>
+        <span id="countDone">Terminées : 0</span>
+    </div>
+
+    <input type="text" id="search" placeholder="Chercher une tâche…">
+
+    <ul id="taskList"></ul>
+
+    <button id="clearAll" class="danger">Tout supprimer</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
